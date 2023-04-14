@@ -20,9 +20,9 @@ Softwareudviklingsmodeler:
 
 User story for Søgemaskine:
 * Brugeren åbner vores app. Han ser på skærmen at han har 3 valgmuligheder for hvad han kan søge på: fag, lærer eller elev.  
-  Han indtaster enten "1", "2" eller "3". Hvis han indtaster noget andet opstår der fejl.
+  Han indtaster enten "1", "2" eller "3". Hvis han indtaster noget andet sker der ikke noget.
 * Brugeren indtaster "1". En ny skærm kommer op med en liste over de forskellige fag.  
   Her kan han indtaste navnet på det fag han vil have informationer om.
-* Brugeren indtaster "Studieteknik".
-* Resultatet for søgningen udskrives på skærmen. Under det står samme menu som brugeren så i starten.  
-  Han kan nu lave en ny søgning hvis han vil.
+* Brugeren indtaster "Studieteknik". Hvis han skriver forkert eller indtaster et fag der ikke findes, bliver han sendt tilbage til start menuen med en fejl besked
+* Resultatet for søgningen udskrives på skærmen. Under det står startmenuen.  
+  Brugeren kan nu lave en ny søgning hvis han vil.
