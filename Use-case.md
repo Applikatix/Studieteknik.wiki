@@ -1,5 +1,5 @@
 # Diagram
-![Use case diagram](https://user-images.githubusercontent.com/116634682/231994646-aef70129-2f41-4268-adb4-cbad8fb56b42.png)
+![Use case diagram](https://user-images.githubusercontent.com/116634682/231988315-9347aa46-9aa3-4a46-aba2-dcf32d1499d5.png)
 
 # Beskrivelser
 
