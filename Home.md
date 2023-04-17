@@ -27,4 +27,5 @@ User story for Søgemaskine:
 * Resultatet for søgningen udskrives på skærmen. Under det står startmenuen.  
   Brugeren kan nu lave en ny søgning hvis han vil.
 
-[Use case diagram](https://github.com/Applikatix/Studieteknik/wiki/Use-case#diagram)
+[Use case diagram](https://github.com/Applikatix/Studieteknik/wiki/Use-case#diagram)  
+[Wireframe/Mockup](https://github.com/Applikatix/Studieteknik/wiki/Wireframe-Mockup)
